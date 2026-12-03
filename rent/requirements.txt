@@ -1,0 +1,3 @@
+# Follow-up only. Original notebook requires PyCaret.
+numpy
+pandas
